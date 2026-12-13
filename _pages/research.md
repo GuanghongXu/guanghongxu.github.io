@@ -6,7 +6,7 @@ author_profile: false
 classes: wide
 ---
 
-<h2> Publication and Working Papers </h2>
+<h2> Publications and Working Papers </h2>
 
 - [“Farm to Fridge: Digital Traceability and Quality Upgrading in the Kenyan Dairy Value Chain”](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5722923)\\
 <span style="font-size: 0.8em;">**_Funding:_** [[NSF Economics Dissertation Grant]](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2242369&HistoricalAwards=false), [[The Weiss Fund]](https://weissfund.uchicago.edu/), [[MIT/J-PAL DAISI]](https://www.atai-research.org/project/digital-traceability-and-quality-upgrading-in-kenyan-dairy-value-chain/), [[PEDL (CEPR/FCDO Initiative)]](https://pedl.cepr.org/content/farm-fridge-digital-traceability-and-quality-upgrading-kenyan-dairy-value-chain-2), [[CGIAR SPIA]](https://iaes.cgiar.org/spia), [[SurveyCTO]](https://www.surveycto.com/blog/2022-surveycto-primary-data-collection-research-grant-awardees/), [[UCSC Blum Center]](https://economicjustice.ucsc.edu/about/about-the-center-for-economic-justice-and-action/), [[UCSC Economics Dissertation Grant]](https://economics.ucsc.edu/)\\
